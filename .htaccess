@@ -1,0 +1,13 @@
+
+# Disable directory listing
+Options -Indexes
+
+# Protect database configuration file
+<Files "database.php">
+    Require all denied
+</Files>
+
+# Block access to hidden files
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
